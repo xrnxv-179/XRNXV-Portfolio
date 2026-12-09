@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>XRNXV Portfolio</title>
+  <meta name="description" content="Portfolio of Arnav Anil Pangavhane (XRNXV), a Computer Technology diploma student at Sanjivani K.B.P. Polytechnic, Kopargaon, passionate about coding and technology.">
+  <meta name="author" content="Arnav Anil Pangavhane">
+  <meta name="keywords" content="Arnav Pangavhane, XRNXV, portfolio, Computer Technology, student developer, coding, Python, C++, Java, HTML, CSS">
+  <meta name="theme-color" content="#050805">
+
+  <!-- Open Graph (link previews). Replace the URL once the site is live. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="XRNXV Portfolio">
+  <meta property="og:description" content="Turning Ideas Into Digital Reality. Computer Technology student, coding and technology enthusiast, aspiring developer.">
+  <!-- <meta property="og:url" content="https://your-site-url"> -->
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050805'/%3E%3Cpath d='M18 18l28 28M46 18L18 46' stroke='%2300ff7f' stroke-width='7' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ================= NAVIGATION ================= -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#home" class="logo" aria-label="XRNXV Portfolio home">
+        <span class="logo__mark">X</span><span class="logo__text">XRNXV Portfolio</span><span class="logo__cursor">_</span>
+      </a>
+      <nav class="nav__links" id="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact" class="nav__cta">Contact</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow reveal"><span class="dot"></span> Kopargaon, Maharashtra &middot; Computer Technology</p>
+          <h1 class="hero__name reveal">ARNAV<br><span class="glow">PANGAVHANE</span></h1>
+          <p class="hero__tagline reveal">&ldquo;Turning Ideas Into Digital Reality.&rdquo;</p>
+          <p class="hero__typing reveal" aria-live="polite">
+            <span class="prompt">&gt;</span> <span id="typing"></span><span class="caret"></span>
+          </p>
+          <p class="hero__sub reveal">Computer Technology Student | Coding &amp; Technology Enthusiast | Aspiring Developer</p>
+          <div class="hero__actions reveal">
+            <a href="assets/Arnav-Pangavhane-CV.pdf" class="btn btn--primary" id="cv-btn" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 19h14"/></svg>
+              Download CV
+            </a>
+            <a href="https://www.linkedin.com/in/arnav-pangavhane/" class="btn btn--ghost linkedin-hero" target="_blank" rel="noopener noreferrer" aria-label="Visit Arnav on LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              LinkedIn Profile
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg>
+            </a>
+            <a href="#projects" class="btn btn--ghost">Explore My Work <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m0 0l-6-6m6 6l-6 6"/></svg></a>
+          </div>
+        </div>
+
+        <aside class="terminal reveal" aria-label="Quick profile">
+          <div class="terminal__bar">
+            <span></span><span></span><span></span>
+            <em>xrnxv@portfolio:~</em>
+          </div>
+          <div class="terminal__body">
+            <p><span class="t-g">$</span> whoami</p>
+            <p class="t-out">Arnav Anil Pangavhane</p>
+            <p><span class="t-g">$</span> alias</p>
+            <p class="t-out">XRNXV</p>
+            <p><span class="t-g">$</span> study --current</p>
+            <p class="t-out">Diploma, Computer Technology<br>Sanjivani K.B.P. Polytechnic</p>
+            <p><span class="t-g">$</span> focus</p>
+            <p class="t-out">Coding &middot; Technology &middot; Building</p>
+            <p><span class="t-g">$</span> <span class="caret"></span></p>
+          </div>
+        </aside>
+      </div>
+      <a href="#about" class="scroll-hint" aria-label="Scroll to About"><span></span></a>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__idx">01</span>
+          <h2>About <span class="glow">Me</span></h2>
+        </header>
+        <div class="about reveal">
+          <p class="about__lead">
+            Hello! I'm Arnav Anil Pangavhane, also known as <strong>XRNXV</strong>.
+            I'm a Computer Technology diploma student at Sanjivani K.B.P. Polytechnic, Kopargaon.
+            I am passionate about coding, technology, and exploring new innovations.
+            I enjoy learning new skills, building digital projects, and continuously improving myself.
+          </p>
+          <ul class="about__chips">
+            <li>Coding</li><li>Technology</li><li>Innovation</li><li>Continuous Learning</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__idx">02</span>
+          <h2>Skills <span class="glow">&amp; Tools</span></h2>
+          <p>Honest levels, always growing.</p>
+        </header>
+        <div class="skills" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= EDUCATION ================= -->
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__idx">03</span>
+          <h2>Education</h2>
+        </header>
+        <div class="edu">
+          <article class="card edu__card reveal">
+            <span class="badge">Current</span>
+            <h3>First Year Diploma &ndash; Computer Technology</h3>
+            <p class="muted">Sanjivani K.B.P. Polytechnic, Kopargaon, Maharashtra</p>
+          </article>
+          <article class="card edu__card reveal">
+            <span class="badge badge--dim">Previous</span>
+            <h3>SSC</h3>
+            <p class="edu__score">91.20<small>%</small></p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__idx">04</span>
+          <h2>Featured <span class="glow">Projects</span></h2>
+          <p>Things I'm building and learning from.</p>
+        </header>
+        <div class="projects" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================= JOURNEY ================= -->
+    <section class="section" id="journey">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__idx">05</span>
+          <h2>My <span class="glow">Journey</span></h2>
+        </header>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- ================= ACHIEVEMENTS + LEARNING ================= -->
+    <section class="section" id="achievements">
+      <div class="container two-col">
+        <div>
+          <header class="section__head reveal">
+            <span class="section__idx">06</span>
+            <h2>Achievements <span class="glow">&amp; Certifications</span></h2>
+          </header>
+          <div class="ach" id="ach-list"></div>
+        </div>
+        <div id="learning">
+          <header class="section__head reveal">
+            <span class="section__idx">07</span>
+            <h2>Currently <span class="glow">Learning</span></h2>
+          </header>
+          <ul class="learning reveal" id="learning-list"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="section__idx">08</span>
+          <h2>Contact <span class="glow">Me</span></h2>
+          <p>Have an idea, question, or opportunity? Let's connect.</p>
+        </header>
+
+        <div class="contact">
+          <div class="contact__info reveal">
+            <a class="contact__row" id="email-row" href="#contact">
+              <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg></span>
+              <span><small>Email</small><strong id="email-text">your-email@example.com</strong></span>
+            </a>
+            <div class="socials" id="socials"></div>
+          </div>
+
+          <form class="card form reveal" id="contact-form" novalidate>
+            <label>Name
+              <input type="text" name="name" autocomplete="name" placeholder="Your name" required>
+            </label>
+            <label>Email
+              <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+            </label>
+            <label>Message
+              <textarea name="message" rows="5" placeholder="What would you like to say?" required></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary">Send Message</button>
+            <p class="form__note" id="form-note" role="status" aria-live="polite">This form opens your email app; it does not send messages directly from this website.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="logo logo--sm" aria-label="Back to top">
+        <span class="logo__mark">X</span><span class="logo__text">XRNXV Portfolio</span>
+      </a>
+      <p>&copy; <span id="year">2026</span> Arnav Anil Pangavhane &middot; Built by <strong>XRNXV</strong></p>
+      <a href="#home" class="to-top" aria-label="Back to top">&uarr; Top</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
