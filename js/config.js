@@ -5,7 +5,7 @@ const SITE = {
   social: {
     linkedin: "https://www.linkedin.com/in/arnav-pangavhane/",
     instagram: "https://www.instagram.com/itz_xrnxv_179/",
-    github: "https://github.com/Arnav07-html"
+    github: "https://github.com/xrnxv-179"
   },
   typing: ["Technology Enthusiast", "Student Developer", "Creative Thinker", "Lifelong Learner"],
   skills: [
